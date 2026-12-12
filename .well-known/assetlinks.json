@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "fr.cartes.simples",
+      "sha256_cert_fingerprints": [
+        "B1:E5:B2:F6:63:47:79:92:A0:20:73:52:20:AD:72:BA:DD:FD:D1:6E:99:48:63:D1:1F:28:F5:A2:76:7C:7F:CB",
+        "B6:24:E9:CC:8D:A8:64:DB:17:FE:6C:37:C4:E5:77:7B:AE:B4:36:FC:66:6A:FA:7C:8A:2E:40:D0:DB:8E:EB:52"
+      ]
+    }
+  }
+]
